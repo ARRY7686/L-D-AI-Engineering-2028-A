@@ -12,7 +12,7 @@ export const llm = new ChatGoogle({
   model,
   apiKey: process.env.GEMINI_API_KEY,
   temperature: 0.2, // What is this?
-  maxOutputTokens : 200
+  maxOutputTokens : 5000
   
 });
 
