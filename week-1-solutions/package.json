@@ -1,0 +1,24 @@
+{
+  "name": "week-1-solutions",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "a1": "node 01-customer-support.js",
+    "a2": "node 02-interview-evaluator.js",
+    "a3": "node 03-career-research.js",
+    "a4": "node 04-university-helpdesk.js",
+    "a5": "node 05-expense-assistant.js",
+    "a6": "node 06-shopping-advisor.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.8.0",
+    "@langchain/core": "^1.5.2",
+    "@langchain/google": "^0.2.18",
+    "@langchain/tavily": "^1.2.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "langchain": "^1.6.10",
+    "zod": "^4.6.7"
+  }
+}
